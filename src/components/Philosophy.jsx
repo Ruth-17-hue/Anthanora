@@ -60,7 +60,7 @@ function Philosophy() {
     <section id="about" className="py-20 md:py-24 bg-cream">
       <div className="container-brand">
         <div className="text-center mb-14">
-          <h2 className="text-2xl md:text-3xl tracking-wide text-ink mb-3">Why Choose ANTHANORA?</h2>
+          <h2 className="text-2xl md:text-3xl tracking-wide text-ink mb-3">Why Choose AthanOra?</h2>
           <div className="flex items-center justify-center gap-2" aria-hidden="true">
             <span className="h-px w-10 bg-gold/60" />
             <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" className="text-gold">

@@ -66,8 +66,7 @@ function Footer() {
               </svg>
             </p>
             <p className="text-sm text-cream/65 leading-relaxed mb-5 max-w-xs">
-              Subscribe for exclusive offers, skincare tips and new product
-              updates.
+              Face, Hair, Body and Soul.
             </p>
 
             {submitted ? (
@@ -130,7 +129,7 @@ function Footer() {
                   <path d="M4 4h16v16H4z" />
                   <path d="M22 6l-10 7L2 6" />
                 </svg>
-                hello@anthanora.com
+                hello@athanora.com
               </li>
               <li className="flex items-start gap-2.5 text-sm text-cream/65">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="mt-0.5 shrink-0 text-gold">
@@ -158,12 +157,12 @@ function Footer() {
 
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <img src={logo} alt="ANTHANORA" className="h-11 w-11 rounded-full object-cover" />
+              <img src={logo} alt="AthanOra" className="h-11 w-11 rounded-full object-cover" />
               <span className="flex flex-col leading-none">
                 <span className="font-display text-lg tracking-wide text-cream">
-                  ANTHANORA
+                  AthanOra
                 </span>
-                <span className="text-[9px] tracking-[0.3em] text-cream/50 mt-0.5">NATURALLY YOU</span>
+                <span className="text-[9px] tracking-[0.3em] text-cream/50 mt-0.5">IMMORTAL GLOW</span>
               </span>
             </div>
             <p className="text-sm text-cream/60 leading-relaxed max-w-[14rem]">
@@ -174,7 +173,7 @@ function Footer() {
         </div>
 
         <div className="mt-10 pt-6 border-t border-cream/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/55">
-          <p>&copy; {new Date().getFullYear()} ANTHANORA. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} AthanOra. All Rights Reserved.</p>
           <p className="flex items-center gap-1.5">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" className="text-gold">
               <path d="M12 2C9 8 4 9 4 15a8 8 0 0 0 16 0c0-6-5-7-8-13z" />
@@ -187,7 +186,7 @@ function Footer() {
               <circle cx="7.5" cy="17.5" r="1.5" fill="currentColor" stroke="none" />
               <circle cx="17.5" cy="17.5" r="1.5" fill="currentColor" stroke="none" />
             </svg>
-            We deliver across Nigeria
+            We deliver Worldwide
           </p>
         </div>
       </div>

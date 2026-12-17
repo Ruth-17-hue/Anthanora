@@ -1,5 +1,5 @@
 import sheaImg from '../assets/products/ing-shea.jpg'
-import charcoalImg from '../assets/products/ing-charcoal.jpg'
+import ashImg from '../assets/products/ing-ash.jpg'
 import lavenderImg from '../assets/products/ing-lavender.jpg'
 import citronellaImg from '../assets/products/ing-citronella.jpg'
 
@@ -11,8 +11,8 @@ const ingredients = [
   },
   {
     name: 'Ash',
-    copy: 'Acts as an anti-aging agent, helping to remove dead skin cells and leaves the skin smooth and glowing.',
-    image: charcoalImg,
+    copy: 'Acts like an anti-aging agent, helping to remove dead skin cells and leaves the skin smooth and glowing.',
+    image: ashImg,
   },
   {
     name: 'Lavender Extract',

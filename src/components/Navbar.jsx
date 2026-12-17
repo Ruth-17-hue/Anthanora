@@ -31,12 +31,12 @@ function Navbar() {
     >
       <nav className="container-brand flex items-center justify-between py-3">
         <a href="#top" className="flex items-center gap-2">
-          <img src={logo} alt="AnthanOra" className="h-11 w-11 rounded-full object-cover" />
-          <span className="hidden sm:flex flex-col leading-none">
+          <img src={logo} alt="AthanOra" className="h-11 w-11 rounded-full object-cover" />
+          <span className="flex flex-col leading-none">
             <span className="font-display text-lg tracking-wide text-cream">
-              AnthanOra
+              AthanOra
             </span>
-            <span className="text-[9px] tracking-[0.3em] text-cream/60 mt-0.5">NATURALLY YOU</span>
+            <span className="text-[9px] tracking-[0.3em] text-cream/60 mt-0.5">IMMORTAL GLOW</span>
           </span>
         </a>
 
